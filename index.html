@@ -68,6 +68,10 @@ h2 .rd{margin-left:10px;vertical-align:middle}
 @media(max-width:760px){.tl .row,.cost .row{grid-template-columns:5.2em minmax(0,1fr) 40px}}
 #thm{position:fixed;right:14px;bottom:14px;z-index:50;min-height:48px;padding:0 18px;border-radius:999px;border:2px solid var(--sky);background:var(--sea);color:#fff;font:500 16px "Noto Sans TC",sans-serif;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 #thm:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+header.top{padding:10px 0}.topin{display:flex;align-items:center;justify-content:space-between;gap:12px}.topin b{font-size:18px}
+header.top button.say{margin-top:0;min-height:44px;font-size:16px}
+html{scroll-padding-top:72px}
+.navbar{position:sticky;top:0;z-index:40;background:var(--bg);border-bottom:1px solid var(--line)}
 </style>
 </head>
 <body>
@@ -81,37 +85,11 @@ h2 .rd{margin-left:10px;vertical-align:middle}
 </div>
 <script>{const g=document.getElementById('gate');let ok=false;try{ok=localStorage.getItem('rp-ok')==='1'}catch(e){}
 if(ok)g.remove();else document.getElementById('gf').addEventListener('submit',e=>{e.preventDefault();if(document.getElementById('gp').value==='888'){try{localStorage.setItem('rp-ok','1')}catch(e){}g.remove()}else document.getElementById('ge').textContent='密碼不對，再試一次'})}</script>
-<header>
- <div class="wrap hero">
-  <div>
-   <h1>退休前考兩張照：先無人機，再職業駕照</h1>
-   <p class="lead">建議用 2027 年上半年的週末，先考 <b>無人機專業操作證（基本級）</b>，約 1～2 個月；接著考 <b>職業小型車駕照</b>，約 1 個月；年中成立小公司，下半年開始接飯店民宿空拍案。</p>
-   <button class="say" id="say" type="button">🔊 用聽的</button>
-  </div>
-  <svg class="pic" viewBox="0 0 520 300" role="img" aria-label="無人機飛在山海與飯店上空，下方一條道路通往遠方">
-   <rect width="520" height="300" rx="22" fill="#123a5f"/>
-   <circle cx="420" cy="70" r="34" fill="#ffd27a"/>
-   <path d="M0 210 L90 140 L160 190 L250 110 L340 185 L420 135 L520 200 V300 H0Z" fill="#1d5a86"/>
-   <path d="M0 240 Q130 215 260 240 T520 235 V300 H0Z" fill="#8fd3ff" opacity=".55"/>
-   <g fill="#fff"><rect x="330" y="200" width="70" height="52" rx="4"/><rect x="345" y="182" width="40" height="20" rx="3"/></g>
-   <g fill="#0a2540"><rect x="340" y="212" width="10" height="10"/><rect x="360" y="212" width="10" height="10"/><rect x="380" y="212" width="10" height="10"/><rect x="340" y="230" width="10" height="10"/><rect x="380" y="230" width="10" height="10"/><rect x="359" y="230" width="12" height="22"/></g>
-   <path d="M60 300 C120 262 190 262 250 300" fill="none" stroke="#ff5c8a" stroke-width="10" stroke-linecap="round"/>
-   <path d="M60 300 C120 262 190 262 250 300" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/>
-   <g transform="translate(190 80)">
-    <line x1="-60" y1="0" x2="60" y2="0" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
-    <rect x="-26" y="-12" width="52" height="24" rx="10" fill="#ff5c8a"/>
-    <circle cx="0" cy="18" r="7" fill="#fff"/>
-    <g fill="#8fd3ff"><ellipse class="prop" cx="-60" cy="-6" rx="24" ry="4"/><ellipse class="prop" cx="60" cy="-6" rx="24" ry="4"/></g>
-    <path d="M0 25 L-55 140 L55 140Z" fill="#8fd3ff" opacity=".18"/>
-   </g>
-   <text x="24" y="40" fill="#fff" font-size="18" font-family="Noto Sans TC,sans-serif">空拍 × 移動 × 自由</text>
-  </svg>
- </div>
-</header>
+<header class="top"><div class="wrap topin"><b>退休前考照路線圖</b><button class="say" id="say" type="button">🔊 用聽的</button></div></header>
 
-<div class="wrap"><nav class="scroll" aria-label="章節">
+<div class="navbar"><div class="wrap"><nav class="scroll" aria-label="章節">
  <a href="#drone">無人機證照</a><a href="#how">報名流程</a><a href="#exam">考試內容</a><a href="#field">場地圖</a><a href="#oral">口試</a><a href="#quiz">模擬題</a><a href="#gear">器材</a><a href="#biz">接案關鍵</a><a href="#car">職業駕照</a><a href="#plan">半年時程</a><a href="#cost">費用</a><a href="#pilot">載人飛行</a>
-</nav></div>
+</nav></div></div>
 
 <main class="wrap">
 <section id="drone">
