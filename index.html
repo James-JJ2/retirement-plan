@@ -37,6 +37,9 @@ h2{font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin:0 0 6px}
 .card dt{color:var(--mute)}
 .card dd{margin:0}
 .card ol,.card ul{margin:0;padding-left:1.3em;font-size:15px}.card li{margin:3px 0}
+svg.fld{width:100%;height:auto;margin:4px 0 10px;color:var(--ink)}
+.card p{margin:0;font-size:15px}.q .opt{margin-bottom:8px}
+details summary{cursor:pointer;color:var(--pink);font-weight:500;min-height:32px}details p{margin-top:4px}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;counter-reset:s}
 .step{background:var(--sea);color:#fff;border-radius:16px;padding:16px}
 .step b{display:block;color:var(--sky);font-size:28px;line-height:1}
@@ -95,7 +98,7 @@ h2 .rd{margin-left:10px;vertical-align:middle}
 </header>
 
 <div class="wrap"><nav class="scroll" aria-label="章節">
- <a href="#drone">無人機證照</a><a href="#how">報名流程</a><a href="#exam">考試內容</a><a href="#gear">器材</a><a href="#biz">接案關鍵</a><a href="#car">職業駕照</a><a href="#plan">半年時程</a><a href="#cost">費用</a><a href="#pilot">載人飛行</a>
+ <a href="#drone">無人機證照</a><a href="#how">報名流程</a><a href="#exam">考試內容</a><a href="#field">場地圖</a><a href="#oral">口試</a><a href="#quiz">模擬題</a><a href="#gear">器材</a><a href="#biz">接案關鍵</a><a href="#car">職業駕照</a><a href="#plan">半年時程</a><a href="#cost">費用</a><a href="#pilot">載人飛行</a>
 </nav></div>
 
 <main class="wrap">
@@ -201,6 +204,80 @@ h2 .rd{margin-left:10px;vertical-align:middle}
    </ul>
    <dl style="margin-top:10px"><dt>報到</dt><dd>上午 9:30～10:30、下午 13:30～14:30，遲到算缺考</dd></dl></div>
  </div>
+</section>
+
+<section id="field">
+ <h2>術科場地圖：I2 是小長方形，I 級是 8 字加側飛</h2>
+ <p class="sub">示意圖，依考照網站整理的場地配置繪製，未完全按比例；實際以考場標線為準。</p>
+ <div class="grid">
+  <div class="card star"><span class="tag">⭐ I2 場地・15×15 公尺</span><h3>H 加四根角錐，圍成 12×5 公尺長方形</h3>
+   <svg class="fld" viewBox="0 0 320 300" role="img" aria-label="I2 術科場地示意圖">
+    <rect x="10" y="10" width="300" height="250" rx="10" fill="#1d5a86" opacity=".18"/>
+    <rect x="40" y="70" width="240" height="100" fill="none" stroke="#ff5c8a" stroke-width="3" stroke-dasharray="8 6"/>
+    <g fill="#ff5c8a"><path d="M40 160 l-8 14 h16z"/><path d="M280 160 l-8 14 h16z"/><path d="M40 60 l-8 14 h16z"/><path d="M280 60 l-8 14 h16z"/></g>
+    <circle cx="160" cy="170" r="20" fill="#fff" stroke="#0a2540" stroke-width="3"/><text x="160" y="177" text-anchor="middle" font-size="18" font-weight="700" fill="#0a2540">H</text>
+    <g font-size="14" fill="currentColor"><text x="22" y="195">P1</text><text x="22" y="55">P2</text><text x="276" y="55">P3</text><text x="276" y="195">P4</text>
+    <text x="160" y="62" text-anchor="middle">12 公尺</text><text x="296" y="125" text-anchor="end" transform="rotate(90 296 125)">5 公尺</text>
+    <text x="160" y="250" text-anchor="middle">👤 考生站在 H 後方</text></g>
+    <path d="M60 120 h40" stroke="#0a2540" stroke-width="3" marker-end="url(#ar)"/><defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#0a2540"/></marker></defs>
+   </svg>
+   <ol>
+    <li>從 H 起飛到 1～2 公尺高，做四面停懸</li>
+    <li>飛到 P1，依 P1→P2→P3→P4 繞一圈，每點停 5 秒、機頭朝前進方向</li>
+    <li>再反方向繞一圈</li>
+    <li>回到 H 上方，降在圓圈內</li>
+   </ol></div>
+  <div class="card"><span class="tag">I 級場地・30×23 公尺</span><h3>H 前方是 8 字，左右各有側飛點</h3>
+   <svg class="fld" viewBox="0 0 320 300" role="img" aria-label="I 級術科場地示意圖">
+    <rect x="10" y="10" width="300" height="270" rx="10" fill="#1d5a86" opacity=".18"/>
+    <circle cx="105" cy="105" r="62" fill="none" stroke="#ff5c8a" stroke-width="10" opacity=".85"/>
+    <circle cx="215" cy="105" r="62" fill="none" stroke="#ff5c8a" stroke-width="10" opacity=".85"/>
+    <circle cx="105" cy="105" r="26" fill="#fff" opacity=".7"/><circle cx="215" cy="105" r="26" fill="#fff" opacity=".7"/>
+    <line x1="40" y1="215" x2="280" y2="215" stroke="#0a2540" stroke-width="2" stroke-dasharray="6 6"/>
+    <circle cx="160" cy="215" r="18" fill="#fff" stroke="#0a2540" stroke-width="3"/><text x="160" y="221" text-anchor="middle" font-size="16" font-weight="700" fill="#0a2540">H</text>
+    <g fill="#0a2540"><path d="M40 205 l-8 14 h16z"/><path d="M280 205 l-8 14 h16z"/><path d="M160 95 l-8 14 h16z"/></g>
+    <g font-size="14" fill="currentColor"><text x="28" y="240">P3</text><text x="268" y="240">P7</text><text x="168" y="92">P4</text>
+    <text x="160" y="200" text-anchor="middle">← 各約 6 公尺 →</text>
+    <text x="105" y="110" text-anchor="middle" font-size="12" fill="#0a2540">內圈</text><text x="215" y="110" text-anchor="middle" font-size="12" fill="#0a2540">內圈</text>
+    <text x="160" y="270" text-anchor="middle">👤 考生站在 H 後方約 7 公尺</text></g>
+   </svg>
+   <ol>
+    <li>四面停懸：機頭朝外→右→內→左→外，各停 5 秒</li>
+    <li>8 字：先逆時針繞左圈，再順時針繞右圈，機頭一路朝前</li>
+    <li>側飛：機頭朝側面，在 P3、H、P7 之間來回，每點停 5 秒</li>
+    <li>五邊：飛到約 20 公尺高，繞 80×20 公尺大長方形，轉彎都往遠離自己的一側</li>
+    <li>緊急返航：監評喊停就原地停住，再飛回較近的 8 字內圈降落</li>
+   </ol></div>
+  <div class="card"><span class="tag">考官在看什麼</span><h3>最常被刷掉的 6 個原因</h3>
+   <ul>
+    <li>停懸時飄出 H 圓圈</li>
+    <li>飛出標線外緣、壓線或撞到角錐</li>
+    <li>每點沒停滿 5 秒，或還沒停穩就開始數</li>
+    <li>機頭方向不對（該朝前進方向卻沒有）</li>
+    <li>低頭看遙控器螢幕</li>
+    <li>每科開始沒喊「3、2、1、Go」，做完沒說「結束」</li>
+   </ul>
+   <dl style="margin-top:10px"><dt>風太大</dt><dd>平均風速 7.5 m/s 或陣風 10 m/s 以上，監評會宣告暫停</dd></dl></div>
+ </div>
+</section>
+
+<section id="oral">
+ <h2>緊急處置口試：答題順序都是「穩住、確認、排除、飛回」</h2>
+ <p class="sub">I2 會考口試；I 級改成實際飛緊急返航。下面是常見題目與建議答法。</p>
+ <div class="grid">
+  <div class="card"><span class="tag">動力或電力異常</span><h3>不排除，直接飛回</h3><p>先暫停任務、穩住飛機，看高度、電壓、電量，選避開人車和建築的路線飛回降落。</p></div>
+  <div class="card"><span class="tag">GPS 訊號異常</span><h3>飛離遮蔽，不行就切姿態模式</h3><p>先離開遮蔽物或干擾源；恢復不了就切到姿態模式，選安全路線飛回。</p></div>
+  <div class="card"><span class="tag">圖傳斷訊</span><h3>天線對準，再不行就返航</h3><p>調整遙控器天線對準飛機、適度調整高度；仍不行就啟動自動返航或手動飛回。</p></div>
+  <div class="card"><span class="tag">電子羅盤異常</span><h3>遠離磁性干擾</h3><p>先飛離鐵皮屋、高壓電塔等干擾源，恢復不了就飛回檢修。</p></div>
+  <div class="card"><span class="tag">飛不回起降點</span><h3>選安全地點迫降</h3><p>判斷高度和距離，回不去就用鏡頭畫面避開障礙，找安全空地降落。</p></div>
+  <div class="card"><span class="tag">事後通報</span><h3>24 小時內報民航局</h3><p>有人死亡或重傷要盡快通報運安會；整台損毀或失蹤，15 天內註銷註冊。</p></div>
+ </div>
+</section>
+
+<section id="quiz">
+ <h2>學科模擬題 12 題：點「看答案」對答案</h2>
+ <p class="sub">依現行規定自編的練習題，不是官方題庫原題。正式準備請刷民航局題庫，或考照網站的線上模擬考。</p>
+ <div class="grid"><div class="card q"><span class="tag">第 1 題</span><h3>遙控無人機一般飛航，最高不得超過距地面或水面多高？</h3><p class="opt">(A) 60 公尺　(B) 120 公尺（400 呎）　(C) 200 公尺</p><details><summary>看答案</summary><p>B。超過要另外申請許可。</p></details></div><div class="card q"><span class="tag">第 2 題</span><h3>沒有特別申請時，可以飛行的時間是？</h3><p class="opt">(A) 全天　(B) 日出後到日落前　(C) 晚上 10 點前</p><details><summary>看答案</summary><p>B。夜間飛行屬於要申請的特殊飛行。</p></details></div><div class="card q"><span class="tag">第 3 題</span><h3>下列哪一種飛行，不用另外申請許可？</h3><p class="opt">(A) 在人群上空　(B) 視距外飛行　(C) 視距內、120 公尺以下、白天的空拍</p><details><summary>看答案</summary><p>C。人群上空、視距外、投擲物品都要申請。</p></details></div><div class="card q"><span class="tag">第 4 題</span><h3>無人機重量達多少，就必須註冊並貼上註冊號碼？</h3><p class="opt">(A) 100 公克　(B) 250 公克　(C) 2 公斤</p><details><summary>看答案</summary><p>B。</p></details></div><div class="card q"><span class="tag">第 5 題</span><h3>無人機發生事故，操作人應在多久內通報民航局？</h3><p class="opt">(A) 2 小時　(B) 24 小時　(C) 7 天</p><details><summary>看答案</summary><p>B。有人死亡或重傷時，還要通報運安會。</p></details></div><div class="card q"><span class="tag">第 6 題</span><h3>無人機整台損毀或遺失，要在幾天內辦理註銷註冊？</h3><p class="opt">(A) 7 天　(B) 15 天　(C) 30 天</p><details><summary>看答案</summary><p>B。</p></details></div><div class="card q"><span class="tag">第 7 題</span><h3>未經許可飛進禁航區（紅區），最高可罰多少？</h3><p class="opt">(A) 3 萬元　(B) 15 萬元　(C) 30 萬元，並可沒入無人機</p><details><summary>看答案</summary><p>C。</p></details></div><div class="card q"><span class="tag">第 8 題</span><h3>多旋翼無人機原地自旋（偏航），是靠什麼達成？</h3><p class="opt">(A) 改變槳葉角度　(B) 讓順時針、逆時針馬達產生轉速差（反扭力）　(C) 尾翼</p><details><summary>看答案</summary><p>B。</p></details></div><div class="card q"><span class="tag">第 9 題</span><h3>冬天低溫飛行時，鋰電池最常見的現象是？</h3><p class="opt">(A) 電量掉得比平常快　(B) 續航變長　(C) 沒有影響</p><details><summary>看答案</summary><p>A。起飛前先讓電池保溫，並保留較多返航電量。</p></details></div><div class="card q"><span class="tag">第 10 題</span><h3>飛行中 GPS（GNSS）訊號異常，最恰當的處置是？</h3><p class="opt">(A) 立刻關閉馬達　(B) 飛離遮蔽物；恢復不了就切姿態模式，選安全路線飛回　(C) 繼續任務</p><details><summary>看答案</summary><p>B。</p></details></div><div class="card q"><span class="tag">第 11 題</span><h3>圖傳畫面中斷時，第一步應該？</h3><p class="opt">(A) 調整遙控器天線對準飛機、適度調整高度　(B) 立刻降落在原地　(C) 重新開機遙控器</p><details><summary>看答案</summary><p>A。仍不行就啟動自動返航。</p></details></div><div class="card q"><span class="tag">第 12 題</span><h3>鋰電池要長期存放，建議的電量是？</h3><p class="opt">(A) 充飽 100%　(B) 大約 40～60%　(C) 完全放空</p><details><summary>看答案</summary><p>B。充飽或放空都會傷電池。</p></details></div></div>
 </section>
 
 <section id="gear">
@@ -310,7 +387,7 @@ h2 .rd{margin-left:10px;vertical-align:middle}
  <a href="https://www.npust.edu.tw/portaldoc/news/113637_1.pdf">民航局 2026 年 5 月修法說明會紀錄</a>、
  <a href="https://www.sogi.com.tw/articles/digitallife/6263517">無人機規費與效期調整報導</a>、
  <a href="https://www.tripool.app/articles/professional-passenger-car">職業小型車駕照考試整理</a>、
- <a href="https://www.storm.mg/article/231061">高齡職業駕駛規定報導</a>、<a href="https://drone.sean.cat/guides/license-exam">無人機考照懶人包</a>、<a href="https://drone.sean.cat/guides/practical-exam">術科考試流程</a>、<a href="https://www.cool3c.com/article/243144">Mini 5 Pro 台灣售價</a>。
+ <a href="https://www.storm.mg/article/231061">高齡職業駕駛規定報導</a>、<a href="https://drone.sean.cat/guides/license-exam">無人機考照懶人包</a>、<a href="https://drone.sean.cat/guides/practical-exam">術科考試流程</a>、<a href="https://drone.sean.cat/guides/emergency-procedures">緊急處置程序</a>、<a href="https://www.cool3c.com/article/243144">Mini 5 Pro 台灣售價</a>。
  法規常修正，報名前請以民航局、監理站、警察局最新公告為準。整理日期：2026 年 12 月 20 日。
 </div></footer>
 
