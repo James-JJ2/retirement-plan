@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>退休前考照路線圖</title>
+<meta name="claude:search" content="一張圖卡式的考照路線圖，整理台灣遙控無人機操作證與職業小型車駕照的種類、報名方式、考試項目、所需時間與費用。以深藍色卡片與時間軸呈現，附朗讀按鈕。類似證照攻略、考照懶人包。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef6fb,#071a2e);--sea:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a;--ink:light-dark(#0a2540,#e8f3fb);--card:light-dark(#ffffff,#0e2c4b);--mute:light-dark(#4a6178,#a9c2d6);--line:light-dark(#d3e3ee,#1f4366)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--sea);color:#fff;padding:36px 0 40px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.1;font-weight:700;margin:0 0 14px}
+.lead{font-size:18px;color:#d7ecfa;max-width:36em}
+.lead b{color:var(--sky)}
+button.say{margin-top:18px;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--pink);color:#fff;font:500 17px "Noto Sans TC",sans-serif;cursor:pointer}
+button.say:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+svg.pic{width:100%;height:auto}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:14px 0}
+nav.scroll a{flex:none;text-decoration:none;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:15px}
+section{padding:30px 0}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 20px 16px}
+.card.star{border:2px solid var(--pink)}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;background:var(--sky);color:var(--sea);font-weight:500;margin-bottom:8px}
+.star .tag{background:var(--pink);color:#fff}
+.card h3{font-size:21px;margin:0 0 10px;line-height:1.3}
+.card dl{margin:0;display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:6px 10px;font-size:15px}
+.card dt{color:var(--mute)}
+.card dd{margin:0}
+.card ol,.card ul{margin:0;padding-left:1.3em;font-size:15px}.card li{margin:3px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;counter-reset:s}
+.step{background:var(--sea);color:#fff;border-radius:16px;padding:16px}
+.step b{display:block;color:var(--sky);font-size:28px;line-height:1}
+.alert{background:var(--pink);color:#fff;border-radius:18px;padding:20px 22px;margin-top:18px}
+.alert h3{margin:0 0 6px;font-size:20px}
+.tl{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;align-items:center}
+.row span{font-size:15px;color:var(--mute)}
+.track{position:relative;height:44px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.bar{position:absolute;top:5px;bottom:5px;border-radius:9px;background:var(--sea);color:#fff;font-size:14px;display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden}
+:root .bar.p{background:var(--pink)}
+.months{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;font-size:13px;color:var(--mute)}
+.months div:last-child{display:grid;grid-template-columns:repeat(12,1fr)}
+.cost{display:grid;gap:8px}
+.cost .row .track{height:34px}
+footer{background:var(--sea);color:#cfe3f2;padding:26px 0;font-size:14px;margin-top:20px}
+footer a{color:var(--sky)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.row,.months{grid-template-columns:5.2em minmax(0,1fr)}.bar{font-size:12px;padding:0 6px}}
+@media(prefers-reduced-motion:no-preference){.prop{transform-origin:center;animation:spin .4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+.rd{flex:none;width:40px;height:40px;border-radius:50%;border:0;background:var(--pink);color:#fff;font-size:17px;cursor:pointer;line-height:1}
+.rd:focus-visible{outline:3px solid var(--sky);outline-offset:2px}.rd.on{background:var(--sky);color:var(--sea)}
+.card,.step,.alert{position:relative}.card>.rd,.step>.rd,.alert>.rd{position:absolute;top:10px;right:10px}
+.card h3,.alert h3{padding-right:44px}.step{padding-right:56px}
+h2 .rd{margin-left:10px;vertical-align:middle}
+.tl .row,.cost .row{grid-template-columns:7em minmax(0,1fr) 40px}
+@media(max-width:760px){.tl .row,.cost .row{grid-template-columns:5.2em minmax(0,1fr) 40px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap hero">
+  <div>
+   <h1>退休前考兩張照：先無人機，再職業駕照</h1>
+   <p class="lead">建議用 2027 年上半年的週末，先考 <b>無人機專業操作證（基本級）</b>，約 1～2 個月；接著考 <b>職業小型車駕照</b>，約 1 個月；年中成立小公司，下半年開始接飯店民宿空拍案。</p>
+   <button class="say" id="say" type="button">🔊 用聽的</button>
+  </div>
+  <svg class="pic" viewBox="0 0 520 300" role="img" aria-label="無人機飛在山海與飯店上空，下方一條道路通往遠方">
+   <rect width="520" height="300" rx="22" fill="#123a5f"/>
+   <circle cx="420" cy="70" r="34" fill="#ffd27a"/>
+   <path d="M0 210 L90 140 L160 190 L250 110 L340 185 L420 135 L520 200 V300 H0Z" fill="#1d5a86"/>
+   <path d="M0 240 Q130 215 260 240 T520 235 V300 H0Z" fill="#8fd3ff" opacity=".55"/>
+   <g fill="#fff"><rect x="330" y="200" width="70" height="52" rx="4"/><rect x="345" y="182" width="40" height="20" rx="3"/></g>
+   <g fill="#0a2540"><rect x="340" y="212" width="10" height="10"/><rect x="360" y="212" width="10" height="10"/><rect x="380" y="212" width="10" height="10"/><rect x="340" y="230" width="10" height="10"/><rect x="380" y="230" width="10" height="10"/><rect x="359" y="230" width="12" height="22"/></g>
+   <path d="M60 300 C120 262 190 262 250 300" fill="none" stroke="#ff5c8a" stroke-width="10" stroke-linecap="round"/>
+   <path d="M60 300 C120 262 190 262 250 300" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="10 10"/>
+   <g transform="translate(190 80)">
+    <line x1="-60" y1="0" x2="60" y2="0" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-26" y="-12" width="52" height="24" rx="10" fill="#ff5c8a"/>
+    <circle cx="0" cy="18" r="7" fill="#fff"/>
+    <g fill="#8fd3ff"><ellipse class="prop" cx="-60" cy="-6" rx="24" ry="4"/><ellipse class="prop" cx="60" cy="-6" rx="24" ry="4"/></g>
+    <path d="M0 25 L-55 140 L55 140Z" fill="#8fd3ff" opacity=".18"/>
+   </g>
+   <text x="24" y="40" fill="#fff" font-size="18" font-family="Noto Sans TC,sans-serif">空拍 × 移動 × 自由</text>
+  </svg>
+ </div>
+</header>
+
+<div class="wrap"><nav class="scroll" aria-label="章節">
+ <a href="#drone">無人機證照</a><a href="#how">報名流程</a><a href="#exam">考試內容</a><a href="#gear">器材</a><a href="#biz">接案關鍵</a><a href="#car">職業駕照</a><a href="#plan">半年時程</a><a href="#cost">費用</a><a href="#pilot">載人飛行</a>
+</nav></div>
+
+<main class="wrap">
+<section id="drone">
+ <h2>無人機操作證有四種，你要的是「專業基本級」</h2>
+ <p class="sub">主管機關：交通部民用航空局。重量以機體加電池計算。</p>
+ <div class="grid">
+  <div class="card"><span class="tag">免證</span><h3>2 公斤以下・休閒</h3><dl>
+   <dt>用途</dt><dd>自己拍好玩（例如輕型空拍機）</dd>
+   <dt>要做</dt><dd>250 公克以上要先上網註冊、貼註冊號碼</dd>
+   <dt>注意</dt><dd>只限休閒。拿來收錢接案就不算休閒</dd></dl></div>
+  <div class="card"><span class="tag">普通操作證</span><h3>休閒用的較大機型</h3><dl>
+   <dt>範圍</dt><dd>2 公斤以上、未達 15 公斤（民航局 2026 年研議放寬到 25 公斤）</dd>
+   <dt>考什麼</dt><dd>只考學科，電腦選擇題</dd>
+   <dt>多久</dt><dd>自己讀題庫約 1～2 週</dd>
+   <dt>費用</dt><dd>學科 200 元，另有發證規費</dd></dl></div>
+  <div class="card star"><span class="tag">⭐ 推薦你考</span><h3>專業操作證・基本級</h3><dl>
+   <dt>用途</dt><dd>業務用途，像幫飯店拍行銷片</dd>
+   <dt>資格</dt><dd>年滿 18 歲，需附體格檢查</dd>
+   <dt>學科</dt><dd>40 題答對 32 題，法規、原理、氣象、緊急處置</dd>
+   <dt>術科</dt><dd>現場考飛：停懸、航線、降落與緊急處置口試（詳見考試內容）</dd>
+   <dt>多久</dt><dd>上訓練班約 3～6 週週末班</dd>
+   <dt>費用</dt><dd>學科 200＋術科 1,200＋證 500 元；訓練班另計</dd>
+   <dt>效期</dt><dd>3 年，到期換證</dd></dl></div>
+  <div class="card"><span class="tag">高級</span><h3>專業操作證・高級</h3><dl>
+   <dt>用途</dt><dd>25 公斤以上大機、特殊任務</dd>
+   <dt>考什麼</dt><dd>學科＋更難的術科</dd>
+   <dt>建議</dt><dd>拍飯店民宿用不到，先不用考</dd></dl></div>
+ </div>
+</section>
+
+<section id="how">
+ <h2>報名五步驟，全部從民航局網站開始</h2>
+ <p class="sub">網站：<a href="https://drone.caa.gov.tw/" rel="noopener">民航局遙控無人機管理資訊系統</a>（也有 DRONE MAP App 可查禁航區）</p>
+ <div class="steps">
+  <div class="step"><b>1</b>上網註冊操作人帳號（有自己的機子再登錄）</div>
+  <div class="step"><b>2</b>報名學科，到監理站用電腦考</div>
+  <div class="step"><b>3</b>上訓練班練飛（自學也可以，但不建議）</div>
+  <div class="step"><b>4</b>預約術科，到民航局認可的測驗場考飛</div>
+  <div class="step"><b>5</b>線上申請發證，可用電子證照</div>
+ </div>
+</section>
+
+<section id="exam">
+ <h2>考試內容：學科 40 題對 32 題，術科只分過或不過</h2>
+ <p class="sub">依民航局測驗規範（2026/01/21 勘誤版）整理。學科、術科都考過才發專業證。</p>
+ <div class="grid">
+  <div class="card star"><span class="tag">學科・專業操作證</span><h3>40 題・60 分鐘・答對 32 題</h3><dl>
+   <dt>範圍</dt><dd>法規、飛行原理、氣象、緊急處置四科，題目出自民航局題庫</dd>
+   <dt>地點</dt><dd>監理站電腦考，交卷馬上知道成績</dd>
+   <dt>報名</dt><dd>不用先體檢；2027 年第一場是 1 月 4 日</dd>
+   <dt>訣竅</dt><dd>線上模擬考連續兩次 85 分以上再去報名</dd>
+   <dt>期限</dt><dd>學科過了，1 年內要考完術科，否則學科重考</dd></dl></div>
+  <div class="card"><span class="tag">學科・普通操作證</span><h3>20 題・30 分鐘・答對 16 題</h3><dl>
+   <dt>範圍</dt><dd>同樣四科，題目較少</dd>
+   <dt>規費</dt><dd>學科 200＋證 250，共 450 元</dd>
+   <dt>建議</dt><dd>當暖身可以考，但不是報考專業證的必要條件</dd></dl></div>
+  <div class="card"><span class="tag">術科・報名與規則</span><h3>每月 1 日、15 日開放報名</h3><dl>
+   <dt>排考</dt><dd>通常開放 4～6 週後的場次，要搶</dd>
+   <dt>時限</dt><dd>全部科目 30 分鐘內飛完</dd>
+   <dt>評分</dt><dd>只分過或不過；每科只飛一次，一科沒過整場重考</dd>
+   <dt>規矩</dt><dd>只能抬頭看飛機，不能看螢幕；助手飛行中不能出聲</dd>
+   <dt>直接不及格</dt><dd>失控、碰撞墜落、危險動作、作弊</dd>
+   <dt>重考</dt><dd>成績通知 30 天後可再報</dd></dl></div>
+ </div>
+
+ <h3 style="margin:26px 0 10px;font-size:22px">術科有兩條路，推薦你走「2 公斤以下 I2」</h3>
+ <div class="grid">
+  <div class="card star"><span class="tag">⭐ 推薦・基本級 I2（2 公斤以下）</span><h3>小機考，證上註記只能飛 2 公斤以下</h3>
+   <ol>
+    <li>飛行前檢查：說明機器規格、檢查遙控器、繞機一圈</li>
+    <li>設定飛行任務：10 分鐘內設定航點與返航點（用定位模式考的人免考）</li>
+    <li>四面停懸：在 H 上方轉四個方向，各停穩 5 秒</li>
+    <li>矩形航線：12×5 公尺長方形，順、逆時針各一圈，高度 1～2 公尺</li>
+    <li>降回 H：降落在圓圈內，腳架不能壓線</li>
+    <li>緊急處置口試：像沒電、GPS 不穩、圖傳斷訊怎麼辦</li>
+    <li>飛行後檢查</li>
+   </ol>
+   <dl style="margin-top:10px"><dt>考試機</dt><dd>Mavic 2、Phantom 4 等 2 公斤以下機型，可自備或租借</dd>
+   <dt>適合你</dt><dd>飯店民宿空拍用的小機都在 2 公斤以下，剛好夠用</dd></dl></div>
+  <div class="card"><span class="tag">基本級 I（2 公斤以上）</span><h3>大機考，之後才能往高級升</h3>
+   <ol>
+    <li>飛行前檢查</li>
+    <li>四面停懸</li>
+    <li>水平 8 字：左右各繞一圈，機頭一路朝前</li>
+    <li>側面前進後退：兩點之間來回</li>
+    <li>五邊飛行：約 80×20 公尺、約 20 公尺高的大長方形</li>
+    <li>緊急返航：監評喊停後，自己判斷飛回最近的圈內降落</li>
+    <li>飛行後檢查</li>
+   </ol>
+   <dl style="margin-top:10px"><dt>考試機</dt><dd>軸距 90～110 公分、4 公斤以上、能用姿態模式</dd>
+   <dt>何時選</dt><dd>將來想考高級、飛大機或噴灑才需要</dd></dl></div>
+  <div class="card"><span class="tag">考試當天要帶</span><h3>九樣東西別漏掉</h3>
+   <ul>
+    <li>准考證、身分證件</li>
+    <li>體檢合格證明正本（1 年內有效）</li>
+    <li>考試機、遙控器、電池（機身貼註冊號碼）</li>
+    <li>飛行前後 360 度檢查表</li>
+    <li>術科測驗安全同意書</li>
+    <li>系統知識填答表（重量、槳、電池、頻率、續航）</li>
+    <li>性能諸元表</li>
+    <li>飛航活動計畫書（只有考高級要）</li>
+   </ul>
+   <dl style="margin-top:10px"><dt>報到</dt><dd>上午 9:30～10:30、下午 13:30～14:30，遲到算缺考</dd></dl></div>
+ </div>
+</section>
+
+<section id="gear">
+ <h2>器材建議：先借機考照，作品集時再買 Mini 5 Pro</h2>
+ <div class="grid">
+  <div class="card"><span class="tag">不用先買</span><h3>報名不需要自己的無人機</h3><dl>
+   <dt>帳號</dt><dd>民航局網站註冊的是「操作人」帳號</dd>
+   <dt>登錄機子</dt><dd>買了 250 公克以上的機子才要登錄、貼號碼</dd>
+   <dt>考試機</dt><dd>訓練班或考場可租借，報名時問清楚費用</dd></dl></div>
+  <div class="card star"><span class="tag">主力機</span><h3>DJI Mini 5 Pro</h3><dl>
+   <dt>重量</dt><dd>249.9 公克（換長續航電池會超過 250 公克，要登錄）</dd>
+   <dt>畫質</dt><dd>1 吋感光元件、4K 120fps、10-bit 色彩，拍飯店夠用</dd>
+   <dt>安全</dt><dd>前向雷射避障，傍晚也能返航</dd>
+   <dt>價格</dt><dd>約 22,090 元起；螢幕遙控器加電池套組約 31,690 元</dd>
+   <dt>注意</dt><dd>不在 I2 考照機清單上，拿來接案，不拿來考試</dd></dl></div>
+  <div class="card"><span class="tag">練習</span><h3>電腦模擬器</h3><dl>
+   <dt>練什麼</dt><dd>四面停懸、矩形航線、8 字，摔了也不心疼</dd>
+   <dt>選擇</dt><dd>DJI 官方模擬器、Liftoff，或考照網站的術科考場模擬器</dd>
+   <dt>頻率</dt><dd>上班日晚上每次 20 分鐘就有效果</dd></dl></div>
+ </div>
+</section>
+
+<section id="biz">
+ <h2>接案關鍵：要用「公司」名義飛</h2>
+ <div class="alert">
+  <h3>個人收錢空拍，法規上不算休閒</h3>
+  依現行規定，業務用途的飛行要由政府機關、學校或「法人」申請，操作的人要持專業操作證。所以你要考到專業基本級，再開一家小小的有限公司，把無人機登記在公司名下，再幫飯店拍才完全合法。進入禁航區（紅區）未經許可最高罰 30 萬元。
+ </div>
+</section>
+
+<section id="car">
+ <h2>職業駕照便宜好考，但 S400 不能直接載客收錢</h2>
+ <p class="sub">駕照歸監理站；載客的執業登記證歸警察局。</p>
+ <div class="grid">
+  <div class="card star"><span class="tag">先考這張</span><h3>職業小型車駕照</h3><dl>
+   <dt>資格</dt><dd>有普通小客車駕照滿 3 個月，通過職業駕駛體檢</dd>
+   <dt>筆試</dt><dd>機械常識，60 分及格</dd>
+   <dt>路考</dt><dd>曲線進退、曲巷調頭、倒車等，70 分及格</dd>
+   <dt>多久</dt><dd>讀題庫加練車約 2～4 週</dd>
+   <dt>費用</dt><dd>約 900 元起；駕訓班約 5,500～8,000 元（非必要）</dd></dl></div>
+  <div class="card"><span class="tag">真的要載客再考</span><h3>計程車執業登記證</h3><dl>
+   <dt>去哪</dt><dd>戶籍地警察局交通單位</dd>
+   <dt>考什麼</dt><dd>計程車法規＋地理環境測驗，再上講習</dd>
+   <dt>費用</dt><dd>報名約 300 元</dd>
+   <dt>車子</dt><dd>要掛營業車牌（靠行或多元計程車），自用 S400 不行</dd></dl></div>
+  <div class="card"><span class="tag">年齡</span><h3>60 歲以上要知道的</h3><dl>
+   <dt>65 歲起</dt><dd>職業駕照改每年體檢、換 1 年效期</dd>
+   <dt>上限</dt><dd>小型車職業駕駛約可做到 70 歲，68 歲後體檢更嚴</dd>
+   <dt>建議</dt><dd>越早考越划算，等於買一張保險</dd></dl></div>
+ </div>
+ <div class="alert">
+  <h3>英文空拍小旅行怎麼載客？</h3>
+  用自己的 S400 收費載客就是白牌車，會被重罰。比較好的做法是跟合法的旅行社或租賃車行合作，由他們負責交通，你負責導覽和空拍；或是行程費用只收拍攝與導覽，不收車資。
+ </div>
+</section>
+
+<section id="plan">
+ <h2>半年拿到無人機證：前置 1 個月、中置 3 個月、後置 2 個月</h2>
+ <p class="sub">實際考照本身最快 6～8 週；卡關的通常是術科排考與天候，所以留 2 個月緩衝。以 2027 年 1 月開始為例，全部用週末。</p>
+ <div class="grid">
+  <div class="card"><span class="tag">前置・第 1～4 週（1 月）</span><h3>準備與報名</h3><dl>
+   <dt>帳號</dt><dd>在民航局系統註冊操作人帳號</dd>
+   <dt>體檢</dt><dd>到醫院做體格檢查（專業證要附）</dd>
+   <dt>選班</dt><dd>比較 2～3 家訓練班，確認有含術科排考、測驗場離家近</dd>
+   <dt>暖身</dt><dd>先讀學科題庫，可順手考普通操作證</dd></dl></div>
+  <div class="card star"><span class="tag">中置・第 5～16 週（2～4 月）</span><h3>上課、考學科、考術科</h3><dl>
+   <dt>上課</dt><dd>週末訓練班約 6～8 次</dd>
+   <dt>學科</dt><dd>第 8 週前到監理站考完，題庫刷到穩定 90 分以上</dd>
+   <dt>練飛</dt><dd>每週再自主練 2 次＋模擬器，專練懸停與自旋</dd>
+   <dt>術科</dt><dd>學科一過就預約，排在第 12～16 週考</dd></dl></div>
+  <div class="card"><span class="tag">後置・第 17～26 週（5～6 月）</span><h3>拿證並準備接案</h3><dl>
+   <dt>發證</dt><dd>線上申請，約 1～2 週拿到電子證</dd>
+   <dt>緩衝</dt><dd>術科沒過就在這段補考</dd>
+   <dt>公司</dt><dd>成立有限公司、無人機改登記在公司名下</dd>
+   <dt>保險</dt><dd>投保業務飛行的第三人責任險</dd>
+   <dt>試拍</dt><dd>拍第一支作品，練剪輯與交片流程</dd></dl></div>
+ </div>
+ <h3 style="margin:26px 0 10px;font-size:20px">2027 上半年週次表</h3>
+ <div class="tl" id="tl"></div>
+ <div class="alert">
+  <h3>半年內一定要做的 5 件事</h3>
+  1 月就報訓練班、2 月底前考過學科、學科一過立刻排術科、每週至少飛 2 次、5 月開始辦公司和保險。只要術科排得到，4 月底就有機會拿證。
+ </div>
+</section>
+
+<section id="cost">
+ <h2>總花費大約 3～5 萬元，最大筆是無人機訓練班</h2>
+ <p class="sub">規費為官方公告；訓練班與公司設立為市場行情估計，以實際報價為準。</p>
+ <div class="cost" id="cost-list"></div>
+</section>
+
+<section id="pilot">
+ <h2>載人飛行執照：當興趣可以，當事業不划算</h2>
+ <div class="grid">
+  <div class="card"><span class="tag">興趣選項</span><h3>超輕型載具</h3><dl>
+   <dt>是什麼</dt><dd>動力滑翔傘、輕型飛機等，加入民航局核准的活動團體受訓</dd>
+   <dt>限制</dt><dd>只能在指定空域、不能載客營利</dd></dl></div>
+  <div class="card"><span class="tag">興趣選項</span><h3>自用駕駛員執照</h3><dl>
+   <dt>是什麼</dt><dd>開小飛機的私人執照，多半要到國外受訓</dd>
+   <dt>代價</dt><dd>費用高、需長期飛行時數</dd></dl></div>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+ 資料來源：<a href="https://wantrich.chinatimes.com/news/20260811900586-420501">民航局 2026 無人機管理工作會議報導</a>、
+ <a href="https://www.npust.edu.tw/portaldoc/news/113637_1.pdf">民航局 2026 年 5 月修法說明會紀錄</a>、
+ <a href="https://www.sogi.com.tw/articles/digitallife/6263517">無人機規費與效期調整報導</a>、
+ <a href="https://www.tripool.app/articles/professional-passenger-car">職業小型車駕照考試整理</a>、
+ <a href="https://www.storm.mg/article/231061">高齡職業駕駛規定報導</a>、<a href="https://drone.sean.cat/guides/license-exam">無人機考照懶人包</a>、<a href="https://drone.sean.cat/guides/practical-exam">術科考試流程</a>、<a href="https://www.cool3c.com/article/243144">Mini 5 Pro 台灣售價</a>。
+ 法規常修正，報名前請以民航局、監理站、警察局最新公告為準。整理日期：2026 年 12 月 20 日。
+</div></footer>
+
+<script>
+{
+const plan=[
+ ["前置準備",0,4,"帳號、體檢、選班",""],
+ ["讀學科",2,8,"刷題庫",""],
+ ["考學科",7,8,"監理站","p"],
+ ["訓練班",4,14,"週末 6～8 次＋自主練飛",""],
+ ["考術科",12,16,"測驗場","p"],
+ ["拿證緩衝",16,20,"發證／補考",""],
+ ["公司保險",18,24,"有限公司、責任險",""],
+ ["試拍作品",22,26,"第一支作品","p"]
+];
+const W=26;
+document.getElementById('tl').innerHTML='<div class="months"><div></div><div>'+[1,2,3,4,5,6].map(m=>'<span style="grid-column:span 2">'+m+'月</span>').join('')+'</div></div>'+plan.map(([n,a,b,t,c])=>'<div class="row"><span>'+n+'</span><div class="track"><div class="bar '+c+'" style="left:'+(a/W*100)+'%;width:'+((b-a)/W*100)+'%">'+t+'</div></div></div>').join('');
+const cost=[["無人機訓練班",30000,"約 2～4 萬"],["公司設立",10000,"約 1 萬起"],["駕訓班（可省）",7000,"約 5,500～8,000"],["無人機規費",1900,"200＋1,200＋500"],["職業駕照規費",900,"約 900"]];
+const max=30000;
+document.getElementById('cost-list').innerHTML=cost.map(([n,v,t],i)=>'<div class="row"><span>'+n+'</span><div class="track"><div class="bar '+(i==0?'p':'')+'" style="left:0;width:'+Math.max(v/max*100,22)+'%">'+t+'</div></div></div>').join('');
+const text="James，結論是：退休前先考兩張照。第一張，無人機專業操作證基本級，用週末上訓練班，大約一到兩個月，要考學科和術科。學科在監理站用電腦考，術科到民航局認可的測驗場現場飛。規費大約一千九百元，訓練班另外兩到四萬。第二張，職業小型車駕照，筆試考機械常識，路考考曲線進退和曲巷調頭，大約一個月、九百元左右。特別提醒兩件事：第一，收錢幫飯店空拍，法規上要用公司名義申請，所以考完照要開一家小有限公司。第二，自用的賓士 S400 不能直接收費載客，英文空拍小旅行可以跟合法旅行社或車行合作。建議時程是二零二七年上半年考完照、年中成立公司、下半年開始接案。";
+const btn=document.getElementById('say');
+const syn=window.speechSynthesis;let cur=null;
+const stopAll=()=>{try{syn.cancel()}catch(e){}document.querySelectorAll('.rd.on').forEach(b=>{b.classList.remove('on');b.textContent='🔊'});btn.textContent='🔊 用聽的'};
+const readOf=el=>{const c=el.cloneNode(true);c.querySelectorAll('.rd').forEach(b=>b.remove());return (c.innerText||c.textContent).replace(/\s+/g,' ').trim()};
+const addRd=(host,src)=>{const b=document.createElement('button');b.type='button';b.className='rd';b.textContent='🔊';b.setAttribute('aria-label','朗讀這一段');
+ b.addEventListener('click',()=>{const was=cur===b&&b.classList.contains('on');stopAll();if(was){cur=null;return}
+  try{const u=new SpeechSynthesisUtterance(readOf(src));u.lang='zh-TW';u.rate=1.5;const v=syn.getVoices().find(x=>/zh[-_]TW/i.test(x.lang));if(v)u.voice=v;
+   u.onend=()=>{b.classList.remove('on');b.textContent='🔊'};cur=b;b.classList.add('on');b.textContent='⏹';syn.speak(u)}catch(e){b.textContent='✕'}});
+ host.appendChild(b)};
+document.querySelectorAll('.card,.step,.alert').forEach(el=>addRd(el,el));
+document.querySelectorAll('main section h2').forEach(h=>{const sec=h.closest('section');addRd(h,h)});
+document.querySelectorAll('.tl .row,.cost .row').forEach(r=>addRd(r,r));
+
+btn.addEventListener('click',()=>{
+ try{
+  const s=window.speechSynthesis;
+  if(s.speaking){stopAll();return}stopAll();
+  const u=new SpeechSynthesisUtterance(text);u.lang='zh-TW';u.rate=1.5;
+  const v=s.getVoices().find(x=>/zh[-_]TW/i.test(x.lang));if(v)u.voice=v;
+  u.onend=()=>btn.textContent='🔊 用聽的';
+  s.speak(u);btn.textContent='⏹ 停止朗讀';
+ }catch(e){btn.textContent='此瀏覽器不支援朗讀'}
+});
+}
+</script>
+</body>
+</html>
