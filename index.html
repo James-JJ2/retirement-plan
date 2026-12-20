@@ -69,6 +69,16 @@ h2 .rd{margin-left:10px;vertical-align:middle}
 </style>
 </head>
 <body>
+<div id="gate" style="position:fixed;inset:0;z-index:99;background:#0a2540;color:#fff;display:flex;align-items:center;justify-content:center;padding:20px">
+ <form id="gf" style="max-width:340px;width:100%;text-align:center">
+  <h2 style="margin:0 0 12px">退休規劃</h2><p style="margin:0 0 16px;color:#d7ecfa">請輸入密碼</p>
+  <input id="gp" type="password" inputmode="numeric" autocomplete="off" aria-label="密碼" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:0;text-align:center">
+  <button type="submit" style="margin-top:12px;width:100%;min-height:48px;border:0;border-radius:999px;background:#ff5c8a;color:#fff;font-size:18px">進入</button>
+  <p id="ge" style="color:#ff9ab5;min-height:1.5em;margin:10px 0 0"></p>
+ </form>
+</div>
+<script>{const g=document.getElementById('gate');let ok=false;try{ok=localStorage.getItem('rp-ok')==='1'}catch(e){}
+if(ok)g.remove();else document.getElementById('gf').addEventListener('submit',e=>{e.preventDefault();if(document.getElementById('gp').value==='888'){try{localStorage.setItem('rp-ok','1')}catch(e){}g.remove()}else document.getElementById('ge').textContent='密碼不對，再試一次'})}</script>
 <header>
  <div class="wrap hero">
   <div>
